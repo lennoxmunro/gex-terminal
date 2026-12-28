@@ -1,8 +1,8 @@
 ﻿# GEX Dealer Positioning Terminal
 
-A clean, low-noise desktop terminal for visualising **Estimated Options Gamma Exposure (GEX)**, mapping dealer hedging levels (**Call Wall**, **Put Wall**, and **Gamma Flip**), and tracking **Options-Implied Expected Move** across US equities and indices.
+A clean, low-noise terminal for visualising **Estimated Options Gamma Exposure (GEX)**, mapping dealer hedging levels (**Call Wall**, **Put Wall**, and **Gamma Flip**), and tracking **Options-Implied Expected Move** across US equities and indices.
 
-![GEX Terminal Preview](preview.png)
+![GEX Terminal Main View](preview.png)
 
 ## How It Works
 
@@ -13,11 +13,13 @@ Options market makers hedge their books dynamically as underlying prices move. T
 - **Gamma Flip (`Purple`):** The estimated price threshold where aggregate dealer positioning shifts between volatility-dampening and volatility-amplifying regimes.
 - **Expected Move Band:** Displays the options-implied price range (`±1σ`) through the furthest selected expiration.
 
-## Key Features
+## Multi-Ticker Watchlist & Session Replay
 
+![Watchlist Scanner and Replay](watchlist.png)
+
+- **Watchlist Scanner:** Scans `SPY`, `SPX`, `QQQ`, `IWM`, and `NVDA` simultaneously to rank proximity to key walls and flip levels.
 - **Unified Price & GEX Profile:** Pairs a 22-day daily price chart (or 5-minute intraday overlay) with a strike-by-strike dealer gamma profile.
-- **Multi-Ticker Watchlist Scanner:** Scans `SPY`, `SPX`, `QQQ`, `IWM`, and `NVDA` simultaneously to rank proximity to key walls and flip levels.
-- **Session Replay & Automated Journaling:** Automatically archives daily sessions and replays historical open interest profiles alongside price action.
+- **Automated Session Journaling:** Archives daily sessions and replays historical open interest profiles alongside price action.
 - **TradingView Integration:** One-click export of Call Wall, Put Wall, and Gamma Flip levels for TradingView charts.
 
 ## Disclaimer
